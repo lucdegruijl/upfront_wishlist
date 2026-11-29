@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T15:01:34.839682+00:00",
+  "last_updated": "2026-11-29T23:40:50.024531+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -1146,7 +1146,7 @@
           "id": 55299505717631,
           "title": "Naturel doosje",
           "price": 3.75,
-          "available": true,
+          "available": false,
           "sku": "3DGRBA-1"
         },
         {
@@ -2909,7 +2909,7 @@
           "id": 57774553203071,
           "title": "Matcha Witte Choco",
           "price": 19.0,
-          "available": true,
+          "available": false,
           "sku": "KGOAMW-1"
         },
         {
