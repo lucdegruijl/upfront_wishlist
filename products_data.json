@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T06:07:22.825312+00:00",
+  "last_updated": "2026-12-01T00:59:59.357908+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -145,7 +145,7 @@
           "id": 55908256579967,
           "title": "Pepermunt",
           "price": 5.0,
-          "available": true,
+          "available": false,
           "sku": "14CTPM-1"
         },
         {
@@ -898,7 +898,7 @@
         {
           "id": 58446770405759,
           "title": "Kruidnoot",
-          "price": 27.0,
+          "price": 19.0,
           "available": true,
           "sku": "FOCRKN-12"
         },
@@ -1114,7 +1114,7 @@
         {
           "id": 58446759985535,
           "title": "Pepernoot",
-          "price": 26.0,
+          "price": 19.0,
           "available": true,
           "sku": "F2BAPN-12"
         },
@@ -1655,7 +1655,7 @@
           "id": 49600231801181,
           "title": "500g",
           "price": 6.0,
-          "available": true,
+          "available": false,
           "sku": "G5FBPK-1"
         },
         {
@@ -2082,7 +2082,7 @@
         {
           "id": 56067194683775,
           "title": "Shaker",
-          "price": 10.0,
+          "price": 14.0,
           "available": true,
           "sku": "STSHTR-1"
         }
@@ -2236,7 +2236,7 @@
           "id": 54919240581503,
           "title": "Granaatappel Vlierbloesem 6",
           "price": 14.0,
-          "available": false,
+          "available": true,
           "sku": "RDLISE-6"
         },
         {
@@ -2881,7 +2881,7 @@
           "id": 57276951429503,
           "title": "Speculaas",
           "price": 19.0,
-          "available": true,
+          "available": false,
           "sku": "KGOASPOU-1"
         },
         {
