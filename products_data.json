@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T00:59:59.357908+00:00",
+  "last_updated": "2026-12-02T01:10:09.091600+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -145,7 +145,7 @@
           "id": 55908256579967,
           "title": "Pepermunt",
           "price": 5.0,
-          "available": false,
+          "available": true,
           "sku": "14CTPM-1"
         },
         {
@@ -1198,7 +1198,7 @@
           "id": 57432178524543,
           "title": "Appel",
           "price": 22.0,
-          "available": false,
+          "available": true,
           "sku": "3PE2AP-1"
         },
         {
@@ -2437,7 +2437,7 @@
           "id": 55135407636863,
           "title": "Aardbei 1st",
           "price": 2.0,
-          "available": true,
+          "available": false,
           "sku": "RDWHAA-1"
         },
         {
@@ -2486,7 +2486,7 @@
           "id": 57555601162623,
           "title": "6-pack Aardbei",
           "price": 14.0,
-          "available": true,
+          "available": false,
           "sku": "RDWHAA-6"
         },
         {
