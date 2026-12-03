@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T01:10:09.091600+00:00",
+  "last_updated": "2026-12-03T06:12:56.824517+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -1193,13 +1193,6 @@
           "price": 22.0,
           "available": true,
           "sku": "3PE2PV-1"
-        },
-        {
-          "id": 57432178524543,
-          "title": "Appel",
-          "price": 22.0,
-          "available": true,
-          "sku": "3PE2AP-1"
         },
         {
           "id": 57536143851903,
