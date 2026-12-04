@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T07:29:55.258205+00:00",
+  "last_updated": "2026-12-04T20:17:27.457064+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -15,7 +15,7 @@
           "id": 59415233593727,
           "title": "RVS Shaker",
           "price": 34.0,
-          "available": false,
+          "available": true,
           "sku": "STSHRV-1"
         }
       ]
@@ -147,6 +147,13 @@
           "price": 24.0,
           "available": true,
           "sku": "7GB2BB-1"
+        },
+        {
+          "id": 58014739988863,
+          "title": "Kers Choco",
+          "price": 24.0,
+          "available": true,
+          "sku": "7GB2KC-1"
         }
       ]
     },
@@ -1665,7 +1672,7 @@
           "id": 49600231801181,
           "title": "500g",
           "price": 6.0,
-          "available": false,
+          "available": true,
           "sku": "G5FBPK-1"
         },
         {
@@ -2447,7 +2454,7 @@
           "id": 55135407636863,
           "title": "Aardbei 1st",
           "price": 2.0,
-          "available": false,
+          "available": true,
           "sku": "RDWHAA-1"
         },
         {
@@ -2496,7 +2503,7 @@
           "id": 57555601162623,
           "title": "6-pack Aardbei",
           "price": 14.0,
-          "available": false,
+          "available": true,
           "sku": "RDWHAA-6"
         },
         {
@@ -2520,7 +2527,7 @@
           "id": 55112139342207,
           "title": "100% Collageen",
           "price": 27.0,
-          "available": false,
+          "available": true,
           "sku": "5GCOPU-1"
         }
       ]
@@ -2609,7 +2616,7 @@
     },
     {
       "id": 9017941360989,
-      "title": "Electrolytes (10st)",
+      "title": "Electrolytes",
       "handle": "electrolytes-10",
       "url": "https://upfront.nl/products/electrolytes-10",
       "product_type": "Sachets",
