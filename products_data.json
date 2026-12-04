@@ -1,8 +1,25 @@
 {
-  "last_updated": "2026-12-03T06:12:56.824517+00:00",
+  "last_updated": "2026-12-04T07:29:55.258205+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
+    {
+      "id": 16128396853631,
+      "title": "RVS Shaker",
+      "handle": "rvs-shaker",
+      "url": "https://upfront.nl/products/rvs-shaker",
+      "product_type": "",
+      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Website_RVS_Shaker3.0_STSHRV_PP_LoadingFrame_v1.png?v=1796231369",
+      "variants": [
+        {
+          "id": 59415233593727,
+          "title": "RVS Shaker",
+          "price": 34.0,
+          "available": false,
+          "sku": "STSHRV-1"
+        }
+      ]
+    },
     {
       "id": 15658771349887,
       "title": "Chiapudding Cup",
@@ -898,7 +915,7 @@
         {
           "id": 58446770405759,
           "title": "Kruidnoot",
-          "price": 19.0,
+          "price": 27.0,
           "available": true,
           "sku": "FOCRKN-12"
         },
@@ -1114,7 +1131,7 @@
         {
           "id": 58446759985535,
           "title": "Pepernoot",
-          "price": 19.0,
+          "price": 26.0,
           "available": true,
           "sku": "F2BAPN-12"
         },
@@ -1635,12 +1652,12 @@
       "handle": "pindakaas",
       "url": "https://upfront.nl/products/pindakaas",
       "product_type": "Meals",
-      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/LoadingFrame_Pindakaas_00000.png?v=1750622095",
+      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/SWebsite_Pindakaas_PP_LoadingFrame_v1.png?v=1792482960",
       "variants": [
         {
           "id": 58890364092799,
           "title": "625g",
-          "price": 6.0,
+          "price": 7.5,
           "available": true,
           "sku": "ONPKBS62-1"
         },
@@ -2591,107 +2608,6 @@
       ]
     },
     {
-      "id": 8420151558493,
-      "title": "Clear Whey Limonade",
-      "handle": "clear-whey",
-      "url": "https://upfront.nl/products/clear-whey",
-      "product_type": "Protein",
-      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Clear_Whey_Limonade_Zwarte_Bes.png?v=1773071116",
-      "variants": [
-        {
-          "id": 50765546750301,
-          "title": "Tropical",
-          "price": 38.0,
-          "available": false,
-          "sku": "P7CWTR-1"
-        },
-        {
-          "id": 48831402115421,
-          "title": "Aardbei Citroen 300g",
-          "price": 37.0,
-          "available": false,
-          "sku": "P1CWAC-1"
-        },
-        {
-          "id": 50780749627741,
-          "title": "Mojito",
-          "price": 38.0,
-          "available": false,
-          "sku": "P7CWMJ-1"
-        },
-        {
-          "id": 52039289962845,
-          "title": "Tropical 25",
-          "price": 1.5,
-          "available": false,
-          "sku": "SACWTR-1"
-        },
-        {
-          "id": 54713537134941,
-          "title": "Mojito 200gr",
-          "price": 13.0,
-          "available": false,
-          "sku": "2GCWMJ-1"
-        },
-        {
-          "id": 55270336889215,
-          "title": "Perzik",
-          "price": 38.0,
-          "available": false,
-          "sku": "P7CWPE-1"
-        },
-        {
-          "id": 55552556466559,
-          "title": "IJsthee Perzik Kamille",
-          "price": 34.0,
-          "available": false,
-          "sku": ""
-        },
-        {
-          "id": 55552560988543,
-          "title": "IJsthee Citroen Hibiscus",
-          "price": 34.0,
-          "available": false,
-          "sku": ""
-        },
-        {
-          "id": 55558458245503,
-          "title": "Lychee Yuzu",
-          "price": 30.0,
-          "available": true,
-          "sku": "P7CWLY-1"
-        },
-        {
-          "id": 55625713385855,
-          "title": "Perzik Kamille IJsthee",
-          "price": 38.0,
-          "available": false,
-          "sku": "7GIJPC-1"
-        },
-        {
-          "id": 55625713418623,
-          "title": "Citroen Hibiscus IJsthee",
-          "price": 37.0,
-          "available": false,
-          "sku": "7GIJLH-1"
-        },
-        {
-          "id": 55902969004415,
-          "title": "Zwarte bes 300",
-          "price": 18.0,
-          "available": true,
-          "sku": "3GCWZB-1"
-        },
-        {
-          "id": 56599948788095,
-          "title": "Limoen Munt",
-          "price": 18.0,
-          "available": false,
-          "sku": null
-        }
-      ]
-    },
-    {
       "id": 9017941360989,
       "title": "Electrolytes (10st)",
       "handle": "electrolytes-10",
@@ -2867,7 +2783,7 @@
           "id": 56889305858431,
           "title": "Chocolade",
           "price": 19.0,
-          "available": true,
+          "available": false,
           "sku": "KGOACZOU-1"
         },
         {
