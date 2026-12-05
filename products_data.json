@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T15:25:57.549458+00:00",
+  "last_updated": "2026-12-05T23:49:42.912481+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -1672,7 +1672,7 @@
           "id": 49600231801181,
           "title": "500g",
           "price": 6.0,
-          "available": true,
+          "available": false,
           "sku": "G5FBPK-1"
         },
         {
