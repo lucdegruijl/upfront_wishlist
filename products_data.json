@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T20:17:27.457064+00:00",
+  "last_updated": "2026-12-05T05:58:17.538315+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -73,7 +73,7 @@
           "id": 58883476488575,
           "title": "Banaan",
           "price": 3.0,
-          "available": true,
+          "available": false,
           "sku": "3GFBRB-1"
         }
       ]
@@ -2872,28 +2872,28 @@
         {
           "id": 39479179051070,
           "title": "Vanille",
-          "price": 33.0,
+          "price": 39.0,
           "available": true,
           "sku": "KGWHVA-1"
         },
         {
           "id": 39976722464830,
           "title": "Chocolade",
-          "price": 33.0,
+          "price": 39.0,
           "available": true,
           "sku": "KGWHCA-1"
         },
         {
           "id": 40009264201790,
           "title": "Banaan",
-          "price": 33.0,
+          "price": 39.0,
           "available": true,
           "sku": "KGWHBA-1"
         },
         {
           "id": 40009265807422,
           "title": "Aardbei",
-          "price": 33.0,
+          "price": 39.0,
           "available": false,
           "sku": "KGWHAA-1"
         },
