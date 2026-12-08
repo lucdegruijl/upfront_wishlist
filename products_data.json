@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T01:15:01.636549+00:00",
+  "last_updated": "2026-12-08T17:38:45.442889+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -821,7 +821,7 @@
         {
           "id": 57124750131583,
           "title": "Pinda Zeezout",
-          "price": 21.0,
+          "price": 12.0,
           "available": true,
           "sku": "FOCRPZ-12"
         },
@@ -1051,7 +1051,7 @@
         {
           "id": 57124887953791,
           "title": "Appel Kaneel",
-          "price": 12.0,
+          "price": 20.0,
           "available": true,
           "sku": "F2BAAK-12"
         },
@@ -1093,7 +1093,7 @@
         {
           "id": 57504914178431,
           "title": "Banaan Pindakaas",
-          "price": 26.0,
+          "price": 12.0,
           "available": true,
           "sku": "F2BABP-12"
         },
@@ -1107,7 +1107,7 @@
         {
           "id": 57874079711615,
           "title": "Matcha Mango",
-          "price": 18.0,
+          "price": 12.0,
           "available": true,
           "sku": "FOBAMM-12"
         },
