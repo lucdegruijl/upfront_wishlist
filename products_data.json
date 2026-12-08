@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T06:10:01.557561+00:00",
+  "last_updated": "2026-12-08T01:15:01.636549+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -58,23 +58,6 @@
           "price": 30.0,
           "available": true,
           "sku": "GIFTTS-1"
-        }
-      ]
-    },
-    {
-      "id": 16026136019327,
-      "title": "Eiwit Rijstpudding 300g",
-      "handle": "eiwit-rijstpudding-300g",
-      "url": "https://upfront.nl/products/eiwit-rijstpudding-300g",
-      "product_type": "",
-      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Website_Rijstpudding_300g_Banaan_3GOOMK-1_PP_LoadingFrame_v1.png?v=1792488822",
-      "variants": [
-        {
-          "id": 58883476488575,
-          "title": "Banaan",
-          "price": 3.0,
-          "available": false,
-          "sku": "3GFBRB-1"
         }
       ]
     },
@@ -288,7 +271,7 @@
         {
           "id": 58445355975039,
           "title": "Mixdoos",
-          "price": 20.0,
+          "price": 26.0,
           "available": true,
           "sku": "FOBAMX-1"
         }
@@ -312,7 +295,7 @@
         {
           "id": 56951367926143,
           "title": "Pistache Framboos",
-          "price": 10.0,
+          "price": 13.0,
           "available": true,
           "sku": "KGOAPF-1"
         },
@@ -681,7 +664,7 @@
       "handle": "honing",
       "url": "https://upfront.nl/products/honing",
       "product_type": "Meals",
-      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/SWebsite_Honing_ONHOBS35-1_PP_LoadingFrame_v2.png?v=1789380044",
+      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/honing.webp?v=1795793944",
       "variants": [
         {
           "id": 58015521603967,
@@ -838,30 +821,9 @@
         {
           "id": 57124750131583,
           "title": "Pinda Zeezout",
-          "price": 27.0,
+          "price": 21.0,
           "available": true,
           "sku": "FOCRPZ-12"
-        },
-        {
-          "id": 57124750164351,
-          "title": "Hazelnoot",
-          "price": 20.0,
-          "available": true,
-          "sku": "FOCRCH-12"
-        },
-        {
-          "id": 57124750197119,
-          "title": "Pistache",
-          "price": 27.0,
-          "available": true,
-          "sku": "FOCRPI-12"
-        },
-        {
-          "id": 57124750229887,
-          "title": "Framboos (V)",
-          "price": 12.0,
-          "available": true,
-          "sku": "FOCRVF-12"
         },
         {
           "id": 57124750262655,
@@ -871,6 +833,13 @@
           "sku": "FOCRPZ-1"
         },
         {
+          "id": 57124750164351,
+          "title": "Hazelnoot",
+          "price": 12.0,
+          "available": true,
+          "sku": "FOCRCH-12"
+        },
+        {
           "id": 57124750295423,
           "title": "Hazelnoot 1st",
           "price": 2.08,
@@ -878,11 +847,25 @@
           "sku": "FOCRCH-1"
         },
         {
+          "id": 57124750197119,
+          "title": "Pistache",
+          "price": 27.0,
+          "available": true,
+          "sku": "FOCRPI-12"
+        },
+        {
           "id": 57124750328191,
           "title": "Pistache 1st",
           "price": 2.08,
           "available": true,
           "sku": "FOCRPI-1"
+        },
+        {
+          "id": 57124750229887,
+          "title": "Framboos (V)",
+          "price": 27.0,
+          "available": true,
+          "sku": "FOCRVF-12"
         },
         {
           "id": 57124750360959,
@@ -988,7 +971,7 @@
         {
           "id": 57124783391103,
           "title": "Bosvruchten Honing",
-          "price": 26.0,
+          "price": 12.0,
           "available": true,
           "sku": "FOCBBH-12"
         },
@@ -1054,7 +1037,7 @@
         {
           "id": 57124887888255,
           "title": "Pistache Framboos",
-          "price": 18.0,
+          "price": 12.0,
           "available": true,
           "sku": "F2BAPF-12"
         },
@@ -1068,7 +1051,7 @@
         {
           "id": 57124887953791,
           "title": "Appel Kaneel",
-          "price": 26.0,
+          "price": 12.0,
           "available": true,
           "sku": "F2BAAK-12"
         },
@@ -2252,7 +2235,7 @@
         {
           "id": 54919240581503,
           "title": "Granaatappel Vlierbloesem 6",
-          "price": 14.0,
+          "price": 16.0,
           "available": true,
           "sku": "RDLISE-6"
         },
@@ -2266,7 +2249,7 @@
         {
           "id": 54919240647039,
           "title": "Appel Kiwi 6",
-          "price": 14.0,
+          "price": 16.0,
           "available": true,
           "sku": "RDLIAK-6"
         },
@@ -2280,7 +2263,7 @@
         {
           "id": 55558364070271,
           "title": "Lychee 6",
-          "price": 14.0,
+          "price": 16.0,
           "available": true,
           "sku": "RDLILY-6"
         },
@@ -2790,7 +2773,7 @@
           "id": 56889305858431,
           "title": "Chocolade",
           "price": 19.0,
-          "available": false,
+          "available": true,
           "sku": "KGOACZOU-1"
         },
         {
