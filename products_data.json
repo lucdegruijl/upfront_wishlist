@@ -1,8 +1,32 @@
 {
-  "last_updated": "2026-12-09T03:12:27.302884+00:00",
+  "last_updated": "2026-12-09T19:57:12.670767+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
+    {
+      "id": 15660436849023,
+      "title": "Granola Repen",
+      "handle": "granola-repen-2-0",
+      "url": "https://upfront.nl/products/granola-repen-2-0",
+      "product_type": "",
+      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Website_GranolaReep_Honing_PP_LoadingFrame_v2.png?v=1777653548",
+      "variants": [
+        {
+          "id": 57446439420287,
+          "title": "Appel Kaneel doosje",
+          "price": 3.0,
+          "available": true,
+          "sku": "FOG2AP-1"
+        },
+        {
+          "id": 57446439453055,
+          "title": "Chocolade doosje",
+          "price": 3.0,
+          "available": true,
+          "sku": "FOG2CH-1"
+        }
+      ]
+    },
     {
       "id": 16128396853631,
       "title": "RVS Shaker",
@@ -17,6 +41,23 @@
           "price": 34.0,
           "available": true,
           "sku": "STSHRV-1"
+        }
+      ]
+    },
+    {
+      "id": 16124845916543,
+      "title": "Kerst Giftbox Premium",
+      "handle": "kerst-giftbox-premium",
+      "url": "https://upfront.nl/products/kerst-giftbox-premium",
+      "product_type": "",
+      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Website_AdventBox_B2B_CP_Still_v2_1.jpg?v=1795697511",
+      "variants": [
+        {
+          "id": 59397083791743,
+          "title": "Kerst Giftbox Premium",
+          "price": 60.0,
+          "available": true,
+          "sku": "GIFTTL-1"
         }
       ]
     },
@@ -56,7 +97,7 @@
           "id": 59169721418111,
           "title": "Kerst Giftbox",
           "price": 30.0,
-          "available": true,
+          "available": false,
           "sku": "GIFTTS-1"
         }
       ]
@@ -849,7 +890,7 @@
         {
           "id": 57124750197119,
           "title": "Pistache",
-          "price": 27.0,
+          "price": 12.0,
           "available": true,
           "sku": "FOCRPI-12"
         },
@@ -863,7 +904,7 @@
         {
           "id": 57124750229887,
           "title": "Framboos (V)",
-          "price": 27.0,
+          "price": 12.0,
           "available": true,
           "sku": "FOCRVF-12"
         },
@@ -1051,7 +1092,7 @@
         {
           "id": 57124887953791,
           "title": "Appel Kaneel",
-          "price": 20.0,
+          "price": 12.0,
           "available": true,
           "sku": "F2BAAK-12"
         },
