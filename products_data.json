@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T12:57:17.395877+00:00",
+  "last_updated": "2026-12-11T08:52:25.576971+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -149,7 +149,7 @@
       "handle": "oats-baked",
       "url": "https://upfront.nl/products/oats-baked",
       "product_type": "",
-      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Website_OatsBaked_BanaanChoco_PP_LoadingFrame_v1.png?v=1773384433",
+      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Render_BakedEiwitOats3.0_Kaneelbroodje_7GB3CR_Still_v1.png?v=1795429770",
       "variants": [
         {
           "id": 57755598127487,
@@ -157,6 +157,13 @@
           "price": 24.0,
           "available": true,
           "sku": "7GBOBR-1"
+        },
+        {
+          "id": 59298313699711,
+          "title": "Kaneelbroodje",
+          "price": 24.0,
+          "available": false,
+          "sku": "7GB3CR-1"
         },
         {
           "id": 57755598094719,
@@ -618,7 +625,7 @@
     },
     {
       "id": 15658961699199,
-      "title": "Whey Isolaat Stevia",
+      "title": "Whey Isolaat",
       "handle": "whey-isolaat-2-0",
       "url": "https://upfront.nl/products/whey-isolaat-2-0",
       "product_type": "",
@@ -870,7 +877,7 @@
           "id": 57124750131583,
           "title": "Pinda Zeezout",
           "price": 12.0,
-          "available": false,
+          "available": true,
           "sku": "FOCRPZ-12"
         },
         {
@@ -1141,8 +1148,8 @@
         {
           "id": 57504914178431,
           "title": "Banaan Pindakaas",
-          "price": 12.0,
-          "available": false,
+          "price": 26.0,
+          "available": true,
           "sku": "F2BABP-12"
         },
         {
@@ -1260,7 +1267,7 @@
     },
     {
       "id": 15418148684159,
-      "title": "Clear Whey Limonade Stevia",
+      "title": "Clear Whey Limonade",
       "handle": "clear-whey-limonade-clean-limoen-munt",
       "url": "https://upfront.nl/products/clear-whey-limonade-clean-limoen-munt",
       "product_type": "",
@@ -1456,7 +1463,7 @@
           "id": 56455449969023,
           "title": "Lungo",
           "price": 7.5,
-          "available": false,
+          "available": true,
           "sku": "ONKOCL20-1"
         }
       ]
