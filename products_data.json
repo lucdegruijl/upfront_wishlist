@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T08:52:25.576971+00:00",
+  "last_updated": "2026-12-12T21:32:16.885887+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -13,17 +13,24 @@
       "variants": [
         {
           "id": 57446439420287,
-          "title": "Appel Kaneel doosje",
+          "title": "Appel Kaneel",
           "price": 3.0,
           "available": true,
           "sku": "FOG2AP-1"
         },
         {
           "id": 57446439453055,
-          "title": "Chocolade doosje",
+          "title": "Chocolade",
           "price": 3.0,
           "available": true,
           "sku": "FOG2CH-1"
+        },
+        {
+          "id": 57446439485823,
+          "title": "Honing",
+          "price": 3.0,
+          "available": true,
+          "sku": "FOG2HO-1"
         }
       ]
     },
@@ -149,7 +156,7 @@
       "handle": "oats-baked",
       "url": "https://upfront.nl/products/oats-baked",
       "product_type": "",
-      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Render_BakedEiwitOats3.0_Kaneelbroodje_7GB3CR_Still_v1.png?v=1795429770",
+      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Website_BakedEiwitOats2.0_Kaneelbroodje_7GB3CR_PP_LoadingPage_v1.1_41702506-9e75-4016-9814-bb771138e53d.png?v=1796979133",
       "variants": [
         {
           "id": 57755598127487,
@@ -162,14 +169,14 @@
           "id": 59298313699711,
           "title": "Kaneelbroodje",
           "price": 24.0,
-          "available": false,
+          "available": true,
           "sku": "7GB3CR-1"
         },
         {
           "id": 57755598094719,
           "title": "Banaan Choco Chip",
           "price": 24.0,
-          "available": true,
+          "available": false,
           "sku": "7GB2BC-1"
         },
         {
@@ -594,7 +601,7 @@
           "id": 57437332865407,
           "title": "Chocolade 1",
           "price": 2.0,
-          "available": true,
+          "available": false,
           "sku": "CUOACZ-1"
         },
         {
@@ -877,14 +884,14 @@
           "id": 57124750131583,
           "title": "Pinda Zeezout",
           "price": 12.0,
-          "available": true,
+          "available": false,
           "sku": "FOCRPZ-12"
         },
         {
           "id": 57124750262655,
           "title": "Pinda Zeezout 1st",
           "price": 2.08,
-          "available": true,
+          "available": false,
           "sku": "FOCRPZ-1"
         },
         {
@@ -1566,21 +1573,14 @@
       "handle": "hazelnootpasta",
       "url": "https://upfront.nl/products/hazelnootpasta",
       "product_type": "Meals",
-      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/SWebsite_Hazelnootpasta_PP_LoadingFrame_v1.png?v=1786525215",
+      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/SWebsite_Hazelnootpasta_ONBEHA40_PP_LoadingPage_v1_9f054a76-2c05-4397-b42b-acf87d9bc73b.png?v=1796983286",
       "variants": [
         {
-          "id": 57434059473279,
-          "title": "Hazelnootpasta.",
-          "price": 4.5,
-          "available": false,
-          "sku": "G2FBHP-1"
-        },
-        {
-          "id": 58014765973887,
+          "id": 58890527670655,
           "title": "Hazelnootpasta",
-          "price": 4.5,
+          "price": 6.0,
           "available": true,
-          "sku": "ONHPBS27-1"
+          "sku": "ONBEHA40-1"
         }
       ]
     },
