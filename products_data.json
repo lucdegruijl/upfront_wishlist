@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T21:32:16.885887+00:00",
+  "last_updated": "2026-12-13T11:39:11.419109+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -1504,7 +1504,7 @@
           "id": 56844742525311,
           "title": "30st",
           "price": 15.0,
-          "available": true,
+          "available": false,
           "sku": "GFSUO3-1"
         }
       ]
