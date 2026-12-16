@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T00:29:43.075140+00:00",
+  "last_updated": "2026-12-16T01:53:33.872260+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -118,11 +118,11 @@
       "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Website_EiwitMatchaRTD_MatchaLatte_PP_LoadingFrame_v1.png?v=1777450893",
       "variants": [
         {
-          "id": 58446814806399,
-          "title": "Matcha Latte Kokos",
-          "price": 4.5,
+          "id": 59566070530431,
+          "title": "Matcha Latte Kokos 12",
+          "price": 27.0,
           "available": true,
-          "sku": "RDI2MA-2"
+          "sku": "RDI2MA-12"
         }
       ]
     },
@@ -207,7 +207,7 @@
           "id": 55908256579967,
           "title": "Pepermunt",
           "price": 5.0,
-          "available": true,
+          "available": false,
           "sku": "14CTPM-1"
         },
         {
@@ -321,11 +321,11 @@
       "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Website_EiwitIjskoffieRTD_Cappuccino_RDI3CA-1_PP_LoadingFrame_v2.png?v=1792755906",
       "variants": [
         {
-          "id": 58446244905343,
-          "title": "Cappuccino",
-          "price": 4.5,
+          "id": 59566014103935,
+          "title": "Cappuccino 12",
+          "price": 27.0,
           "available": true,
-          "sku": "RDI3CA-2"
+          "sku": "RDI3CA-12"
         }
       ]
     },
@@ -622,7 +622,7 @@
           "id": 57437332898175,
           "title": "Appel Kaneel 1",
           "price": 2.0,
-          "available": true,
+          "available": false,
           "sku": "CUOAAK-1"
         }
       ]
@@ -1518,7 +1518,7 @@
           "id": 56844742525311,
           "title": "30st",
           "price": 15.0,
-          "available": false,
+          "available": true,
           "sku": "GFSUO3-1"
         }
       ]
