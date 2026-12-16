@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T01:53:33.872260+00:00",
+  "last_updated": "2026-12-16T16:40:57.353653+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -104,7 +104,7 @@
           "id": 59169721418111,
           "title": "Kerst Giftbox",
           "price": 30.0,
-          "available": true,
+          "available": false,
           "sku": "GIFTTS-1"
         }
       ]
@@ -600,30 +600,6 @@
           "price": 29.0,
           "available": true,
           "sku": "GFSUPM-1"
-        }
-      ]
-    },
-    {
-      "id": 15658768040319,
-      "title": "Eiwit Oats Cup",
-      "handle": "eiwit-oats-cup",
-      "url": "https://upfront.nl/products/eiwit-oats-cup",
-      "product_type": "",
-      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Website_OatsRTE_Chocolade_PP_LoadingFrame_v1.png?v=1778240706",
-      "variants": [
-        {
-          "id": 57437332865407,
-          "title": "Chocolade 1",
-          "price": 2.0,
-          "available": false,
-          "sku": "CUOACZ-1"
-        },
-        {
-          "id": 57437332898175,
-          "title": "Appel Kaneel 1",
-          "price": 2.0,
-          "available": false,
-          "sku": "CUOAAK-1"
         }
       ]
     },
@@ -1469,23 +1445,6 @@
           "price": 14.0,
           "available": true,
           "sku": "D6IESI-1"
-        }
-      ]
-    },
-    {
-      "id": 15411101499775,
-      "title": "Koffie Cups",
-      "handle": "koffie-cups-lungo",
-      "url": "https://upfront.nl/products/koffie-cups-lungo",
-      "product_type": "",
-      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Website_KoffieCups_PP_LoadingFrame_v1.png?v=1765548444",
-      "variants": [
-        {
-          "id": 56455449969023,
-          "title": "Lungo",
-          "price": 7.5,
-          "available": false,
-          "sku": "ONKOCL20-1"
         }
       ]
     },
@@ -2573,7 +2532,7 @@
       "handle": "collageen",
       "url": "https://upfront.nl/products/collageen",
       "product_type": "Sport Supplements",
-      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Collageen_Aardbei_Citroen.png?v=1750622039",
+      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Collageen_Puur_Image.png?v=1750290199",
       "variants": [
         {
           "id": 55112139342207,
@@ -2814,7 +2773,7 @@
           "id": 58446822539647,
           "title": "Stroopwafel",
           "price": 19.0,
-          "available": true,
+          "available": false,
           "sku": "KGOASW-1"
         },
         {
