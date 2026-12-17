@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T04:38:19.175261+00:00",
+  "last_updated": "2026-12-17T12:21:15.166543+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -852,13 +852,6 @@
           "price": 32.0,
           "available": false,
           "sku": "7GWHCM-1"
-        },
-        {
-          "id": 54713569870173,
-          "title": "Cappuccino 300",
-          "price": 19.0,
-          "available": true,
-          "sku": "3GWHCP-1"
         }
       ]
     },
