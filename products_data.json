@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T03:55:36.841302+00:00",
+  "last_updated": "2026-12-21T14:13:13.903336+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -866,7 +866,7 @@
         {
           "id": 57124750131583,
           "title": "Pinda Zeezout",
-          "price": 18.0,
+          "price": 27.0,
           "available": true,
           "sku": "FOCRPZ-12"
         },
@@ -1082,7 +1082,7 @@
         {
           "id": 57124887888255,
           "title": "Pistache Framboos",
-          "price": 12.0,
+          "price": 20.0,
           "available": true,
           "sku": "F2BAPF-12"
         },
@@ -1274,7 +1274,7 @@
           "id": 56705464402303,
           "title": "Aardbei Citroen",
           "price": 38.0,
-          "available": true,
+          "available": false,
           "sku": "P7CCAC-1"
         },
         {
@@ -1663,28 +1663,14 @@
       "handle": "pindakaas",
       "url": "https://upfront.nl/products/pindakaas",
       "product_type": "Meals",
-      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/SWebsite_Pindakaas_PP_LoadingFrame_v1.png?v=1792482960",
+      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/ONBEPI37_v1.png?v=1793176562",
       "variants": [
         {
-          "id": 58890364092799,
-          "title": "625g",
-          "price": 7.5,
-          "available": false,
-          "sku": "ONPKBS62-1"
-        },
-        {
-          "id": 49600231801181,
-          "title": "500g",
+          "id": 58990342701439,
+          "title": "370g",
           "price": 6.0,
-          "available": false,
-          "sku": "G5FBPK-1"
-        },
-        {
-          "id": 53013975433565,
-          "title": "500g Buitenbeentje",
-          "price": 4.5,
-          "available": false,
-          "sku": "G5BBPK-1"
+          "available": true,
+          "sku": "ONBEPI37-1"
         }
       ]
     },
