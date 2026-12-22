@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T14:13:13.903336+00:00",
+  "last_updated": "2026-12-22T00:02:04.445739+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -63,7 +63,7 @@
           "id": 59397083791743,
           "title": "Kerst Giftbox Premium",
           "price": 60.0,
-          "available": true,
+          "available": false,
           "sku": "GIFTTL-1"
         }
       ]
