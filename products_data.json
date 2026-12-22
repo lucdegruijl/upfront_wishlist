@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T00:02:04.445739+00:00",
+  "last_updated": "2026-12-22T13:28:23.223773+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -784,7 +784,7 @@
           "id": 56466054775167,
           "title": "Beef Jerky doosje",
           "price": 17.5,
-          "available": true,
+          "available": false,
           "sku": "SNGVRN40-5"
         },
         {
@@ -1274,7 +1274,7 @@
           "id": 56705464402303,
           "title": "Aardbei Citroen",
           "price": 38.0,
-          "available": false,
+          "available": true,
           "sku": "P7CCAC-1"
         },
         {
@@ -2497,11 +2497,11 @@
           "sku": "RDWHAA-6"
         },
         {
-          "id": 57555601195391,
-          "title": "6-pack Vanille",
-          "price": 8.4,
-          "available": false,
-          "sku": "RDWHVA-6"
+          "id": 58014738481535,
+          "title": "6-pack Vanille 3.0",
+          "price": 14.0,
+          "available": true,
+          "sku": "RDW3VA-6"
         }
       ]
     },
