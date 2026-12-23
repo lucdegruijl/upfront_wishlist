@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T13:04:57.171037+00:00",
+  "last_updated": "2026-12-23T22:33:45.034612+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -228,7 +228,7 @@
     },
     {
       "id": 15796921368959,
-      "title": "Probiotica",
+      "title": "Biotica",
       "handle": "probiotica",
       "url": "https://upfront.nl/products/probiotica",
       "product_type": "",
@@ -1250,7 +1250,7 @@
           "id": 57536143851903,
           "title": "Sinaasappel",
           "price": 22.0,
-          "available": true,
+          "available": false,
           "sku": "3PE2SI-1"
         }
       ]
@@ -1511,7 +1511,7 @@
     },
     {
       "id": 15416924373375,
-      "title": "Algen Multivitamine",
+      "title": "Algen Multi",
       "handle": "algen-multivitamine",
       "url": "https://upfront.nl/products/algen-multivitamine",
       "product_type": "",
