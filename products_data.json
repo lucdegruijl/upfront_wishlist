@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T04:51:33.823664+00:00",
+  "last_updated": "2026-12-24T13:13:24.926913+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -207,7 +207,7 @@
           "id": 55908256579967,
           "title": "Pepermunt",
           "price": 5.0,
-          "available": false,
+          "available": true,
           "sku": "14CTPM-1"
         },
         {
@@ -1250,7 +1250,7 @@
           "id": 57536143851903,
           "title": "Sinaasappel",
           "price": 22.0,
-          "available": false,
+          "available": true,
           "sku": "3PE2SI-1"
         }
       ]
@@ -2479,14 +2479,14 @@
           "id": 57432217977215,
           "title": "Banaan 1st",
           "price": 2.0,
-          "available": true,
+          "available": false,
           "sku": "RDWHBA-1"
         },
         {
           "id": 57432218009983,
           "title": "6-pack Banaan",
           "price": 14.0,
-          "available": true,
+          "available": false,
           "sku": "RDWHBA-6"
         },
         {
