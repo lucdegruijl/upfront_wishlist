@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T12:39:47.878626+00:00",
+  "last_updated": "2026-12-27T21:52:26.424476+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -1250,7 +1250,7 @@
           "id": 57536143851903,
           "title": "Sinaasappel",
           "price": 22.0,
-          "available": true,
+          "available": false,
           "sku": "3PE2SI-1"
         }
       ]
