@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T14:31:16.152846+00:00",
+  "last_updated": "2026-12-29T23:04:31.366748+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -104,7 +104,7 @@
           "id": 59169721418111,
           "title": "Kerst Giftbox",
           "price": 30.0,
-          "available": true,
+          "available": false,
           "sku": "GIFTTS-1"
         }
       ]
@@ -1077,7 +1077,7 @@
       "handle": "eiwitreep-1",
       "url": "https://upfront.nl/products/eiwitreep-1",
       "product_type": "",
-      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Website_Eiwitreep_MatchaMango_PP_LoadingFrame_v2.png?v=1787323614",
+      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Website_Eiwitreep_AppelKaneel_PP_LoadingFrame_v2.png?v=1774436443",
       "variants": [
         {
           "id": 57124887888255,
