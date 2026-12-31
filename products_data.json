@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T04:58:19.267086+00:00",
+  "last_updated": "2026-12-31T13:53:16.468108+00:00",
   "shipping_cost": 4.95,
   "free_shipping_threshold": 59.0,
   "products": [
@@ -52,23 +52,6 @@
       ]
     },
     {
-      "id": 16124845916543,
-      "title": "Kerst Giftbox L",
-      "handle": "kerst-giftbox-premium",
-      "url": "https://upfront.nl/products/kerst-giftbox-premium",
-      "product_type": "mix",
-      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Website_AdventBox_B2B_CP_Still_v2_1.jpg?v=1795697511",
-      "variants": [
-        {
-          "id": 59397083791743,
-          "title": "Kerst Giftbox Premium",
-          "price": 60.0,
-          "available": false,
-          "sku": "GIFTTL-1"
-        }
-      ]
-    },
-    {
       "id": 15658771349887,
       "title": "Chiapudding Cup",
       "handle": "chiapudding-cup",
@@ -89,23 +72,6 @@
           "price": 2.0,
           "available": true,
           "sku": "CUCPMP-1"
-        }
-      ]
-    },
-    {
-      "id": 16077513425279,
-      "title": "Kerst Giftbox",
-      "handle": "giftbox-kerst-12",
-      "url": "https://upfront.nl/products/giftbox-kerst-12",
-      "product_type": "mix",
-      "image": "https://cdn.shopify.com/s/files/1/0254/4667/8590/files/Website_AdventBox_B2C_PP_LoadingPage_v2_1.png?v=1794845931",
-      "variants": [
-        {
-          "id": 59169721418111,
-          "title": "Kerst Giftbox",
-          "price": 30.0,
-          "available": false,
-          "sku": "GIFTTS-1"
         }
       ]
     },
